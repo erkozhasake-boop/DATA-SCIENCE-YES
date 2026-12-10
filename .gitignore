@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+~$*.xlsx
+.idea/
+.venv/
+venv/
+local_config.py
